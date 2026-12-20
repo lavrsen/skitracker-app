@@ -1,0 +1,11 @@
+{
+  "appId": "dk.skitrack.app",
+  "appName": "SkiTrack",
+  "webDir": "www",
+  "android": {
+    "useLegacyBridge": true
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}
